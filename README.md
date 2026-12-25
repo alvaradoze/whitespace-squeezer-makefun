@@ -1,8 +1,8 @@
 # Whitespace Squeezer
 
-![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36?repo=alvaradoze%2Fwhitespace-squeezer-makefun)
-![make.fun rank](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36?repo=alvaradoze%2Fwhitespace-squeezer-makefun&type=rank)
-![make.fun reward](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36?repo=alvaradoze%2Fwhitespace-squeezer-makefun&type=reward)
+![make.fun](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36.svg)
+![make.fun rank](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36/alvaradoze/whitespace-squeezer-makefun/rank.svg)
+![make.fun reward](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36/alvaradoze/whitespace-squeezer-makefun/reward.svg)
 
 Entry for the [make.fun bounty](https://make.fun/bounty/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36).
 
